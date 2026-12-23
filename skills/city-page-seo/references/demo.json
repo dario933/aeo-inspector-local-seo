@@ -1,0 +1,17 @@
+[
+  {
+    "label": "Lincoln, NE",
+    "places": ["Lincoln, Nebraska", "Lincoln"],
+    "text": "We collect bulky furniture in Lincoln, Nebraska. Choose a pickup date online, tell us which items need removing, and reserve a two-hour arrival window. Place items beside the driveway before the team arrives. Our crew will confirm the final price before loading the truck."
+  },
+  {
+    "label": "Omaha, NE",
+    "places": ["Omaha, Nebraska", "Omaha"],
+    "text": "We collect bulky furniture in Omaha, Nebraska. Choose a pickup date online, tell us which items need removing, and reserve a two-hour arrival window. Place items beside the driveway before the team arrives. Our crew will confirm the final price before loading the truck."
+  },
+  {
+    "label": "Council Bluffs, IA",
+    "places": ["Council Bluffs, Iowa", "Council Bluffs"],
+    "text": "We collect bulky furniture in Council Bluffs, Iowa. Choose a pickup date online, tell us which items need removing, and reserve a two-hour arrival window. Place items beside the driveway before the team arrives. Our crew will confirm the final price before loading the truck. Saturday pickup closes at noon on Friday."
+  }
+]
